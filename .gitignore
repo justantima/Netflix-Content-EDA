@@ -221,3 +221,11 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Netflix EDA project-specific files
+
+# Ignore the local dataset CSV
+Dataset/*.csv
+
+# Ignore operating system files
+.DS_Store
